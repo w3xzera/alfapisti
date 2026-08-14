@@ -1,5 +1,5 @@
 /* Pişti — çevrimdışı önbellek */
-var CACHE = 'pisti-v1';
+var CACHE = 'pisti-v2';
 var ASSETS = [
   './',
   './index.html',

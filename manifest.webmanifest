@@ -1,9 +1,10 @@
 {
-  "name": "Pişti",
-  "short_name": "Pişti",
+  "name": "AlfaPişti — Klasik Pişti Oyunu",
+  "short_name": "AlfaPişti",
   "description": "Klasik Türk kağıt oyunu Pişti — tek kişilik, çevrimdışı oynanır.",
   "lang": "tr",
   "dir": "ltr",
+  "id": "./",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
